@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fliesenleger gesucht | Fliesen Schmied Wallersdorf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1e201f;
+    --text-gray:#5b5b5a;
+    --text-gray-soft:#7a7977;
+    --cream:#f1ece1;
+    --cream-deep:#e6ddc9;
+    --red:#df2148;
+    --red-deep:#bf1638;
+    --bronze:#8f683e;
+    --line:#d9cdb3;
+    --white:#ffffff;
+    --error:#df2148;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3,.eyebrow,.btn,.tag{
+    font-family:'Poppins','Inter',sans-serif;
+  }
+
+  img{max-width:100%;display:block;}
+
+  .wrap{
+    max-width:1120px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+
+  /* ---------- TOP BAR ---------- */
+  .topbar{
+    background:var(--ink);
+    color:var(--cream);
+    font-size:13px;
+    letter-spacing:.02em;
+  }
+  .topbar .wrap{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:9px 24px;
+    flex-wrap:wrap;
+    gap:6px;
+  }
+  .topbar a{color:var(--cream);text-decoration:none;}
+  .topbar .badge{
+    color:var(--red);
+    font-weight:600;
+  }
+
+  /* ---------- HEADER / LOGO ---------- */
+  header.brand{
+    background:var(--cream);
+    padding:18px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .brand .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .logo{
+    display:flex;
+    flex-direction:column;
+    line-height:1.05;
+  }
+  .logo .t1{
+    font-family:'Poppins',sans-serif;
+    font-weight:800;
+    font-size:22px;
+    letter-spacing:.04em;
+    color:var(--ink);
+  }
+  .logo .t2{
+    font-family:'Poppins',sans-serif;
+    font-weight:800;
+    font-size:22px;
+    letter-spacing:.04em;
+    color:var(--ink);
+  }
+  .logo .rule{
+    width:46px;
+    height:2px;
+    background:var(--red);
+    margin:4px 0;
+  }
+  .logo .sub{
+    font-size:10.5px;
+    letter-spacing:.14em;
+    color:var(--text-gray);
+    text-transform:uppercase;
+  }
+  .since{
+    font-size:13px;
+    color:var(--text-gray);
+    text-align:right;
+  }
+  .since strong{
+    display:block;
+    color:var(--red-deep);
+    font-size:20px;
+    font-family:'Poppins',sans-serif;
+    font-weight:800;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:var(--ink);
+    color:var(--white);
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.05fr 0.95fr;
+    align-items:stretch;
+    min-height:560px;
+  }
+  .hero-copy{
+    padding:64px 0 64px 24px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    max-width:560px;
+    margin-left:auto;
+    position:relative;
+    z-index:2;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:rgba(163,113,63,.18);
+    border:1px solid var(--red);
+    color:var(--red);
+    font-size:12.5px;
+    font-weight:600;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    padding:6px 14px;
+    border-radius:999px;
+    width:fit-content;
+    margin-bottom:22px;
+  }
+  .hero h1{
+    font-size:44px;
+    font-weight:800;
+    line-height:1.12;
+    letter-spacing:-0.01em;
+    margin-bottom:18px;
+  }
+  .hero h1 .accent{color:var(--red);}
+  .hero p.lead{
+    font-size:17px;
+    color:#d8d3c8;
+    max-width:480px;
+    margin-bottom:30px;
+  }
+  .hero-facts{
+    display:flex;
+    gap:26px;
+    margin-bottom:34px;
+    flex-wrap:wrap;
+  }
+  .hero-facts div{
+    border-left:2px solid var(--red);
+    padding-left:12px;
+  }
+  .hero-facts .num{
+    font-family:'Poppins',sans-serif;
+    font-weight:800;
+    font-size:22px;
+    color:var(--white);
+    display:block;
+  }
+  .hero-facts .lbl{
+    font-size:12.5px;
+    color:#bdb6a8;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:var(--red);
+    color:var(--white);
+    border:none;
+    font-weight:700;
+    font-size:15.5px;
+    padding:16px 30px;
+    border-radius:8px;
+    cursor:pointer;
+    text-decoration:none;
+    transition:background .15s ease, transform .15s ease;
+    width:fit-content;
+  }
+  .btn:hover{background:var(--red-deep);transform:translateY(-1px);}
+  .btn .arrow{
+    width:20px;height:20px;
+    border:1.5px solid currentColor;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:12px;
+  }
+  .hero-note{
+    font-size:13px;
+    color:#9b9486;
+    margin-top:14px;
+  }
+
+  .hero-photo{
+    position:relative;
+    background:#0e0d0c;
+  }
+  .hero-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center 30%;
+    opacity:.92;
+  }
+  .hero-photo::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(100deg, var(--ink) 0%, rgba(28,27,25,.55) 28%, rgba(28,27,25,0) 60%);
+  }
+  .hero-loc{
+    position:absolute;
+    bottom:28px;
+    left:28px;
+    z-index:3;
+    background:rgba(28,27,25,.78);
+    backdrop-filter:blur(4px);
+    color:var(--white);
+    padding:10px 16px;
+    border-radius:8px;
+    font-size:13.5px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    border:1px solid rgba(255,255,255,.12);
+  }
+
+  /* ---------- TRUST STRIP ---------- */
+  .trust{
+    background:var(--cream-deep);
+    border-bottom:1px solid var(--line);
+  }
+  .trust .wrap{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:18px;
+    padding:20px 24px;
+  }
+  .trust-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14.5px;
+    color:var(--text-gray);
+    font-weight:500;
+  }
+  .trust-item .dot{
+    width:8px;height:8px;border-radius:50%;background:var(--red);flex:none;
+  }
+
+  /* ---------- SECTION SHARED ---------- */
+  section{padding:78px 0;}
+  .section-head{
+    max-width:680px;
+    margin-bottom:46px;
+  }
+  .tag{
+    display:inline-block;
+    color:var(--red-deep);
+    font-weight:700;
+    font-size:13px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+  .section-head h2{
+    font-size:32px;
+    font-weight:800;
+    line-height:1.2;
+    color:var(--ink);
+  }
+  .section-head p{
+    margin-top:14px;
+    font-size:16px;
+    color:var(--text-gray);
+  }
+
+  /* ---------- WHY CARDS ---------- */
+  .why-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+  }
+  .why-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:28px 24px;
+  }
+  .why-card .ico{
+    width:44px;height:44px;
+    border-radius:10px;
+    background:var(--cream-deep);
+    color:var(--red-deep);
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:18px;
+    font-size:20px;
+  }
+  .why-card h3{
+    font-size:17.5px;
+    font-weight:700;
+    margin-bottom:8px;
+    color:var(--ink);
+  }
+  .why-card p{
+    font-size:14.5px;
+    color:var(--text-gray);
+  }
+
+  /* ---------- PROCESS ---------- */
+  .process{
+    background:var(--ink);
+    color:var(--cream);
+  }
+  .process .section-head h2{color:var(--white);}
+  .process .section-head p{color:#bdb6a8;}
+  .process .tag{color:var(--red);}
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:0;
+    position:relative;
+  }
+  .steps::before{
+    content:"";
+    position:absolute;
+    top:23px;
+    left:5%;
+    right:5%;
+    height:1px;
+    background:rgba(255,255,255,.15);
+  }
+  .step{
+    position:relative;
+    padding-right:18px;
+  }
+  .step .stepnum{
+    width:46px;height:46px;
+    border-radius:50%;
+    background:var(--red);
+    color:var(--white);
+    font-weight:800;
+    font-family:'Poppins',sans-serif;
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:20px;
+    position:relative;
+    z-index:2;
+    font-size:16px;
+  }
+  .step h3{
+    font-size:16px;
+    font-weight:700;
+    margin-bottom:8px;
+    color:var(--white);
+  }
+  .step p{
+    font-size:14px;
+    color:#bdb6a8;
+  }
+
+  /* ---------- FORM SECTION ---------- */
+  .apply{
+    background:var(--cream-deep);
+  }
+  .apply-grid{
+    display:grid;
+    grid-template-columns:0.95fr 1.05fr;
+    gap:48px;
+    align-items:start;
+  }
+  .apply-side h2{
+    font-size:30px;
+    font-weight:800;
+    line-height:1.22;
+    margin-bottom:16px;
+    color:var(--ink);
+  }
+  .apply-side p{
+    font-size:15.5px;
+    color:var(--text-gray);
+    margin-bottom:24px;
+  }
+  .check-list{
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .check-list li{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    font-size:14.5px;
+    color:var(--ink);
+  }
+  .check-list .ck{
+    flex:none;
+    width:22px;height:22px;
+    border-radius:50%;
+    background:var(--red);
+    color:var(--white);
+    font-size:12px;
+    display:flex;align-items:center;justify-content:center;
+    margin-top:1px;
+  }
+  .quote-box{
+    margin-top:32px;
+    border-left:3px solid var(--red);
+    padding-left:16px;
+  }
+  .quote-box p{
+    font-style:italic;
+    font-size:15px;
+    color:var(--text-gray);
+    margin-bottom:6px;
+  }
+  .quote-box span{
+    font-size:13px;
+    font-weight:700;
+    color:var(--ink);
+  }
+
+  /* FORM CARD */
+  .form-card{
+    background:var(--white);
+    border-radius:16px;
+    border:1px solid var(--line);
+    padding:34px;
+    box-shadow:0 18px 40px -20px rgba(28,27,25,.25);
+  }
+  .form-card .form-title{
+    font-size:21px;
+    font-weight:800;
+    color:var(--ink);
+    margin-bottom:6px;
+  }
+  .form-card .form-sub{
+    font-size:14px;
+    color:var(--text-gray);
+    margin-bottom:26px;
+  }
+  .progress-track{
+    display:flex;
+    gap:6px;
+    margin-bottom:28px;
+  }
+  .progress-track .seg{
+    flex:1;
+    height:4px;
+    border-radius:4px;
+    background:var(--cream-deep);
+    overflow:hidden;
+  }
+  .progress-track .seg .fill{
+    height:100%;
+    width:0%;
+    background:var(--red);
+    transition:width .25s ease;
+  }
+  .field{margin-bottom:20px;}
+  .field label{
+    display:block;
+    font-size:13.5px;
+    font-weight:600;
+    color:var(--ink);
+    margin-bottom:8px;
+  }
+  .field .hint{
+    font-size:12.5px;
+    color:#8a8478;
+    font-weight:400;
+    margin-left:4px;
+  }
+  .field input[type="text"],
+  .field input[type="tel"],
+  .field input[type="email"],
+  .field input[type="number"]{
+    width:100%;
+    padding:13px 14px;
+    border:1.5px solid var(--line);
+    border-radius:8px;
+    font-size:15px;
+    font-family:inherit;
+    background:var(--cream);
+    color:var(--ink);
+    transition:border-color .15s ease;
+  }
+  .field input:focus{
+    outline:none;
+    border-color:var(--red);
+    background:var(--white);
+  }
+  .option-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+  }
+  .option-grid.single{grid-template-columns:1fr;}
+  .opt{
+    border:1.5px solid var(--line);
+    border-radius:8px;
+    padding:13px 14px;
+    font-size:14.5px;
+    color:var(--ink);
+    cursor:pointer;
+    background:var(--cream);
+    text-align:left;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    transition:border-color .15s ease, background .15s ease;
+    font-family:inherit;
+  }
+  .opt input{accent-color:var(--red);width:16px;height:16px;flex:none;}
+  .opt:hover{border-color:var(--red);}
+  .opt.selected{
+    border-color:var(--red);
+    background:#fbf4ea;
+  }
+  .form-actions{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:8px;
+    gap:12px;
+  }
+  .btn-secondary{
+    background:none;
+    border:none;
+    color:var(--text-gray);
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    padding:10px 4px;
+  }
+  .btn-secondary:disabled{opacity:0;pointer-events:none;}
+  .step-pane{display:none;}
+  .step-pane.active{display:block;}
+  .privacy-note{
+    font-size:12px;
+    color:#9b9486;
+    margin-top:18px;
+    line-height:1.5;
+  }
+  .privacy-note a{color:var(--red-deep);}
+
+  /* result panes */
+  .result-pane{
+    text-align:center;
+    padding:18px 4px;
+  }
+  .result-pane .ico-circle{
+    width:62px;height:62px;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 18px;
+    font-size:28px;
+    color:var(--white);
+  }
+  .result-pane.success .ico-circle{background:var(--red-deep);}
+  .result-pane.filter .ico-circle{background:var(--text-gray);}
+  .result-pane h3{
+    font-size:20px;
+    font-weight:800;
+    margin-bottom:10px;
+    color:var(--ink);
+  }
+  .result-pane p{
+    font-size:14.5px;
+    color:var(--text-gray);
+    max-width:380px;
+    margin:0 auto 8px;
+  }
+
+  /* ---------- FAQ ---------- */
+  .faq-list{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  .faq-item{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:10px;
+    overflow:hidden;
+  }
+  .faq-q{
+    width:100%;
+    text-align:left;
+    background:none;
+    border:none;
+    padding:18px 22px;
+    font-size:15.5px;
+    font-weight:700;
+    color:var(--ink);
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:14px;
+    font-family:inherit;
+  }
+  .faq-q .plus{
+    flex:none;
+    color:var(--red-deep);
+    font-size:20px;
+    font-weight:400;
+    transition:transform .2s ease;
+  }
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .25s ease;
+  }
+  .faq-a-inner{
+    padding:0 22px 20px;
+    font-size:14.5px;
+    color:var(--text-gray);
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background:var(--ink);
+    color:#bdb6a8;
+    padding:40px 0 26px;
+  }
+  footer .wrap{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:18px;
+    font-size:13px;
+  }
+  footer .f-brand{
+    color:var(--white);
+    font-weight:800;
+    font-family:'Poppins',sans-serif;
+    font-size:16px;
+    margin-bottom:6px;
+  }
+  footer a{color:#bdb6a8;text-decoration:none;}
+
+  /* ---------- STICKY MOBILE CTA ---------- */
+  .sticky-cta{
+    display:none;
+    position:fixed;
+    bottom:0;left:0;right:0;
+    z-index:50;
+    background:var(--ink);
+    padding:12px 18px;
+    box-shadow:0 -8px 24px rgba(0,0,0,.25);
+  }
+  .sticky-cta .btn{width:100%;justify-content:center;}
+
+  @media (max-width:920px){
+    .hero-grid{grid-template-columns:1fr;min-height:auto;}
+    .hero-copy{margin-left:0;padding:48px 24px 36px;max-width:none;}
+    .hero-photo{height:300px;}
+    .why-grid{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr 1fr;row-gap:36px;}
+    .steps::before{display:none;}
+    .apply-grid{grid-template-columns:1fr;}
+    .option-grid{grid-template-columns:1fr;}
+    .since{display:none;}
+    section{padding:56px 0;}
+    .sticky-cta{display:block;}
+    body{padding-bottom:74px;}
+    .hero h1{font-size:34px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Moosfürther Str. 51, 94522 Wallersdorf</span>
+    <span class="badge">Jetzt Fliesenleger (m/w/d) gesucht</span>
+  </div>
+</div>
+
+<header class="brand">
+  <div class="wrap">
+    <div class="logo">
+      <span class="t1">FLIESEN</span>
+      <span class="t2">SCHMIED</span>
+      <div class="rule"></div>
+      <span class="sub">Meisterbetrieb seit 1978</span>
+    </div>
+    <div class="since">
+      <strong>3.</strong>
+      Generation Familienbetrieb
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding:0;">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor"><circle cx="4" cy="4" r="4"/></svg> Karriere bei Fliesen Schmied</span>
+      <h1>Du bist Fliesenleger <span class="accent">mit Erfahrung?</span></h1>
+      <p class="lead">Arbeite an hochwertigen Projekten statt Baustellenstress. Festanstellung bei einem Meisterbetrieb in dritter Generation, direkt in Wallersdorf.</p>
+
+      <div class="hero-facts">
+        <div><span class="num">1978</span><span class="lbl">gegründet</span></div>
+        <div><span class="num">3.</span><span class="lbl">Generation</span></div>
+        <div><span class="num">50&nbsp;km</span><span class="lbl">Einsatzradius</span></div>
+      </div>
+
+      <a href="#bewerben" class="btn">Jetzt in 2 Minuten bewerben <span class="arrow">→</span></a>
+      <span class="hero-note">Keine Bewerbungsmappe nötig. Antwort innerhalb von 48 Stunden.</span>
+    </div>
+    <div class="hero-photo">
+      <img src="https://fliesen-schmied.de/wp-content/uploads/2025/09/Fliesen-Schmied-Wallersdorf-Aussenaufnahme2.jpg" alt="Fliesen Schmied Wallersdorf Außenansicht" onerror="this.style.display='none'">
+      <div class="hero-loc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 1 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg> Wallersdorf, Niederbayern</div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="trust-item"><span class="dot"></span> Meisterbetrieb seit 1978</div>
+    <div class="trust-item"><span class="dot"></span> Familiengeführt, dritte Generation</div>
+    <div class="trust-item"><span class="dot"></span> Spezialist für XXL-Formate bis 300 cm</div>
+    <div class="trust-item"><span class="dot"></span> Feste Projekte, kein Akkordstress</div>
+  </div>
+</div>
+
+<section class="why">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Warum Fliesen Schmied</span>
+      <h2>Ein Betrieb, der weiß, was sein Handwerk wert ist</h2>
+      <p>Fliesen Schmied wurde 1978 von Josef Schmied gegründet und wird heute von Florian Schmied in dritter Generation geführt. Was sich seitdem nicht verändert hat: der Anspruch an saubere, termingerechte Arbeit, mit der man sich auch privat zeigen kann.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></div>
+        <h3>Anspruchsvolle Projekte</h3>
+        <p>Vom klassischen Bad bis zur XXL-Großformat-Fliese mit 300 cm Kantenlänge. Hier verlegst du nicht nur Standardware.</p>
+      </div>
+      <div class="why-card">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Familiärer Umgang</h3>
+        <p>Kleines, eingespieltes Team. Kurze Wege, direkte Absprachen mit dem Chef, keine endlose Hierarchie.</p>
+      </div>
+      <div class="why-card">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.5-7-12a7 7 0 1 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+        <h3>Regionale Projekte</h3>
+        <p>Einsätze im Umkreis von Wallersdorf. Planbare Fahrtwege statt wochenlanger Montage auf entfernten Baustellen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">So läuft die Bewerbung</span>
+      <h2>In vier Schritten zum Gespräch</h2>
+      <p>Kein langes Anschreiben, keine Wartezeit. Du füllst das kurze Formular aus, wir melden uns persönlich.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="stepnum">01</div>
+        <h3>Formular ausfüllen</h3>
+        <p>Ein paar kurze Fragen zu Erfahrung, Mobilität und Verfügbarkeit. Dauert keine 2 Minuten.</p>
+      </div>
+      <div class="step">
+        <div class="stepnum">02</div>
+        <h3>Wir prüfen deine Angaben</h3>
+        <p>Florian Schmied sieht sich jede Bewerbung persönlich an, keine automatische Absage.</p>
+      </div>
+      <div class="step">
+        <div class="stepnum">03</div>
+        <h3>Persönlicher Anruf</h3>
+        <p>Bei Passung melden wir uns telefonisch für ein kurzes, unkompliziertes Kennenlernen.</p>
+      </div>
+      <div class="step">
+        <div class="stepnum">04</div>
+        <h3>Vor-Ort-Termin</h3>
+        <p>Du lernst den Betrieb und das Team in Wallersdorf kennen, ganz ohne Druck.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="apply" id="bewerben">
+  <div class="wrap">
+    <div class="apply-grid">
+      <div class="apply-side">
+        <span class="tag">Jetzt bewerben</span>
+        <h2>Passt das zu deiner Erfahrung?</h2>
+        <p>Wir suchen einen erfahrenen Fliesenleger oder eine erfahrene Fliesenlegerin für unseren Meisterbetrieb. Das Formular hilft uns, schneller zu sehen, ob es passt, damit du nicht unnötig wartest.</p>
+        <ul class="check-list">
+          <li><span class="ck"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> Berufserfahrung im Fliesenlegen, kein Quereinstieg ohne Vorkenntnisse</li>
+          <li><span class="ck"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> Wohnort im Umkreis von ca. 50 km um Wallersdorf</li>
+          <li><span class="ck"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> Führerschein für wechselnde Baustellen</li>
+          <li><span class="ck"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> Start innerhalb der nächsten Monate möglich</li>
+        </ul>
+        <div class="quote-box">
+          <p>„Du bist heute nicht aufgewacht, um durchschnittlich zu sein.“</p>
+          <span>Florian Schmied, Inhaber</span>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <div id="formStepWrap">
+          <div class="form-title">Kurzbewerbung</div>
+          <div class="form-sub">4 Fragen, dann sind wir im Bilde.</div>
+          <div class="progress-track" id="progressTrack">
+            <div class="seg"><div class="fill"></div></div>
+            <div class="seg"><div class="fill"></div></div>
+            <div class="seg"><div class="fill"></div></div>
+            <div class="seg"><div class="fill"></div></div>
+            <div class="seg"><div class="fill"></div></div>
+          </div>
+
+          <form id="applyForm">
+            <div class="step-pane active" data-step="1">
+              <div class="field">
+                <label>Wie viel Erfahrung hast du im Fliesenlegen?</label>
+                <div class="option-grid single" data-name="erfahrung">
+                  <label class="opt"><input type="radio" name="erfahrung" value="5plus" required> Über 5 Jahre Berufserfahrung</label>
+                  <label class="opt"><input type="radio" name="erfahrung" value="1-5"> 1 bis 5 Jahre Berufserfahrung</label>
+                  <label class="opt"><input type="radio" name="erfahrung" value="ausbildung"> Aktuell in Ausbildung</label>
+                  <label class="opt"><input type="radio" name="erfahrung" value="keine"> Keine Erfahrung, möchte einsteigen</label>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn-secondary" disabled>Zurück</button>
+                <button type="button" class="btn next-btn">Weiter <span class="arrow">→</span></button>
+              </div>
+            </div>
+
+            <div class="step-pane" data-step="2">
+              <div class="field">
+                <label>Wo wohnst du? <span class="hint">PLZ oder Ort reicht</span></label>
+                <input type="text" name="wohnort" placeholder="z. B. 94522 Wallersdorf" required>
+              </div>
+              <div class="field">
+                <label>Hast du Führerschein und eigenes Auto?</label>
+                <div class="option-grid" data-name="mobil">
+                  <label class="opt"><input type="radio" name="mobil" value="ja" required> Ja, beides</label>
+                  <label class="opt"><input type="radio" name="mobil" value="fuehrerschein"> Nur Führerschein</label>
+                  <label class="opt"><input type="radio" name="mobil" value="nein"> Nein</label>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn-secondary prev-btn">Zurück</button>
+                <button type="button" class="btn next-btn">Weiter <span class="arrow">→</span></button>
+              </div>
+            </div>
+
+            <div class="step-pane" data-step="3">
+              <div class="field">
+                <label>Ab wann kannst du anfangen?</label>
+                <div class="option-grid single" data-name="start">
+                  <label class="opt"><input type="radio" name="start" value="sofort" required> Sofort verfügbar</label>
+                  <label class="opt"><input type="radio" name="start" value="1-3monate"> In 1 bis 3 Monaten</label>
+                  <label class="opt"><input type="radio" name="start" value="spaeter"> Später, nur unverbindlich informieren</label>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn-secondary prev-btn">Zurück</button>
+                <button type="button" class="btn next-btn">Weiter <span class="arrow">→</span></button>
+              </div>
+            </div>
+
+            <div class="step-pane" data-step="4">
+              <div class="field">
+                <label>Wie heißt du?</label>
+                <input type="text" name="name" placeholder="Vor- und Nachname" required>
+              </div>
+              <div class="field">
+                <label>Telefonnummer <span class="hint">für den Rückruf</span></label>
+                <input type="tel" name="telefon" placeholder="z. B. 0151 1234567" required>
+              </div>
+              <div class="field">
+                <label>E-Mail</label>
+                <input type="email" name="email" placeholder="du@beispiel.de" required>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn-secondary prev-btn">Zurück</button>
+                <button type="submit" class="btn">Bewerbung absenden <span class="arrow">→</span></button>
+              </div>
+              <p class="privacy-note">Mit dem Absenden stimmst du der Verarbeitung deiner Angaben gemäß unserer <a href="#">Datenschutzerklärung</a> zu. Deine Daten gehen ausschließlich an Fliesen Schmied.</p>
+            </div>
+          </form>
+
+          <div class="result-pane success" id="resultSuccess" style="display:none;">
+            <div class="ico-circle"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <h3>Danke, deine Bewerbung ist da</h3>
+            <p>Florian Schmied meldet sich innerhalb von 48 Stunden persönlich bei dir, telefonisch oder per Mail.</p>
+            <p style="font-size:13px;color:#9b9486;">Du kannst diese Seite jetzt schließen.</p>
+          </div>
+
+          <div class="result-pane filter" id="resultFilter" style="display:none;">
+            <div class="ico-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><line x1="12" y1="11" x2="12" y2="16.5"/><circle cx="12" cy="7.8" r="0.6" fill="currentColor"/></svg></div>
+            <h3>Danke für dein Interesse</h3>
+            <p id="filterText">Aktuell suchen wir vor allem erfahrene Fliesenleger im Umkreis von Wallersdorf. Wir heben deine Angaben trotzdem auf und melden uns, falls sich das ändert.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Fragen & Antworten</span>
+      <h2>Bevor du dich bewirbst</h2>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q">Brauche ich eine vollständige Bewerbungsmappe?<span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Nein. Das Formular oben reicht für den ersten Kontakt völlig aus. Lebenslauf und Zeugnisse besprechen wir, falls es zum persönlichen Gespräch kommt.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Ich habe noch keine Berufserfahrung, kann ich mich trotzdem bewerben?<span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Aktuell suchen wir primär erfahrene Fachkräfte. Trage dich gerne trotzdem ein, wir melden uns, falls sich das ändert oder eine Stelle für den Einstieg frei wird.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Wie schnell bekomme ich eine Rückmeldung?<span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">In der Regel innerhalb von 48 Stunden. Florian Schmied sieht sich jede Bewerbung persönlich an und meldet sich direkt bei dir.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Muss ich aus Wallersdorf selbst kommen?<span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Nein, ein Einsatzradius von etwa 50 km rund um Wallersdorf passt gut, solange die Anfahrt zu den Baustellen für dich machbar ist.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="f-brand">FLIESEN SCHMIED</div>
+      <div>Moosfürther Str. 51, 94522 Wallersdorf</div>
+      <div>Meisterbetrieb seit 1978</div>
+    </div>
+    <div>
+      <div><a href="https://fliesen-schmied.de/impressum/">Impressum</a></div>
+      <div><a href="https://fliesen-schmied.de/datenschutzerklaerung/">Datenschutzerklärung</a></div>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="#bewerben" class="btn">Jetzt bewerben →</a>
+</div>
+
+<script>
+  // option selection highlight
+  document.querySelectorAll('.opt').forEach(label=>{
+    const input = label.querySelector('input');
+    input.addEventListener('change', ()=>{
+      document.querySelectorAll(`input[name="${input.name}"]`).forEach(i=>{
+        i.closest('.opt').classList.toggle('selected', i.checked);
+      });
+    });
+  });
+
+  // multi step logic
+  const panes = Array.from(document.querySelectorAll('.step-pane'));
+  let current = 0;
+  const segs = document.querySelectorAll('.progress-track .seg .fill');
+
+  function updateProgress(){
+    segs.forEach((s,i)=>{ s.style.width = i <= current ? '100%' : '0%'; });
+  }
+  updateProgress();
+
+  function validatePane(pane){
+    const radios = {};
+    let ok = true;
+    pane.querySelectorAll('input[required]').forEach(inp=>{
+      if(inp.type === 'radio'){
+        radios[inp.name] = radios[inp.name] || pane.querySelector(`input[name="${inp.name}"]:checked`);
+        if(!radios[inp.name]) ok = false;
+      } else if(inp.type === 'text' || inp.type === 'tel' || inp.type === 'email'){
+        if(!inp.value.trim()) ok = false;
+      }
+    });
+    return ok;
+  }
+
+  document.querySelectorAll('.next-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const pane = panes[current];
+      if(!validatePane(pane)){
+        pane.style.animation = 'none';
+        pane.querySelectorAll('input').forEach(i=>{ if(i.hasAttribute('required') && !i.value && i.type!=='radio') i.style.borderColor = 'var(--error)'; });
+        return;
+      }
+      pane.classList.remove('active');
+      current++;
+      panes[current].classList.add('active');
+      updateProgress();
+    });
+  });
+
+  document.querySelectorAll('.prev-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      panes[current].classList.remove('active');
+      current--;
+      panes[current].classList.add('active');
+      updateProgress();
+    });
+  });
+
+  // submit + soft qualification logic
+  document.getElementById('applyForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = new FormData(this);
+    const erfahrung = data.get('erfahrung');
+    const mobil = data.get('mobil');
+
+    document.getElementById('formStepWrap').querySelector('.form-title').style.display='none';
+    document.getElementById('formStepWrap').querySelector('.form-sub').style.display='none';
+    document.getElementById('progressTrack').style.display='none';
+    this.style.display='none';
+
+    // simple sort: keine Erfahrung ODER nicht mobil -> sanfte Filter-Nachricht statt harter Absage
+    if(erfahrung === 'keine' || mobil === 'nein'){
+      let msg = 'Aktuell suchen wir vor allem erfahrene Fliesenleger mit eigener Mobilität für wechselnde Baustellen. ';
+      if(erfahrung === 'keine'){
+        msg += 'Da du noch am Anfang stehst, heben wir deine Angaben trotzdem auf und melden uns, falls eine passende Stelle frei wird.';
+      } else {
+        msg += 'Da Mobilität für wechselnde Baustellen wichtig ist, klären wir kurz telefonisch, ob sich das organisieren lässt.';
+      }
+      document.getElementById('filterText').textContent = msg;
+      document.getElementById('resultFilter').style.display='block';
+    } else {
+      document.getElementById('resultSuccess').style.display='block';
+    }
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', ()=>{
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i=>{
+        i.classList.remove('open');
+        i.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
